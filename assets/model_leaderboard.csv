@@ -1,0 +1,5 @@
+Model,Accuracy,respiratory_risk_F1,waterborne_risk_F1,chronic_risk_F1,vector_borne_risk_F1
+gradient_boosting,0.995,0.8888888888888888,1.0,1.0,1.0
+random_forest,0.975,0.3333333333333333,1.0,0.9,1.0
+logistic_regression,0.8025,0.15384615384615385,0.3684210526315789,0.0,0.5882352941176471
+neural_network,0.775,0.0,0.0,0.0,0.0

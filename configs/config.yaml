@@ -1,0 +1,79 @@
+# Data Configuration
+data:
+  n_samples: 2000
+  n_regions: 50
+  seed: 42
+  
+  # Feature generation parameters
+  air_quality:
+    mean: 120.0
+    std: 40.0
+    
+  water_contamination:
+    mean: 0.3
+    std: 0.2
+    
+  population_density:
+    mean: 3000.0
+    std: 1000.0
+    
+  elderly_ratio:
+    mean: 0.12
+    std: 0.05
+
+# Model Configuration
+model:
+  # Neural network architecture
+  hidden_dims: [64, 32]
+  dropout_rate: 0.2
+  learning_rate: 0.001
+  
+  # Training parameters
+  epochs: 100
+  batch_size: 32
+  test_size: 0.2
+  
+  # Baseline models
+  random_forest:
+    n_estimators: 100
+    random_state: 42
+    
+  gradient_boosting:
+    n_estimators: 100
+    random_state: 42
+
+# Evaluation Configuration
+evaluation:
+  risk_labels:
+    - respiratory_risk
+    - waterborne_risk
+    - chronic_risk
+    - vector_borne_risk
+  
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+    - roc_auc
+
+# Visualization Configuration
+visualization:
+  colors:
+    - "#FF6B6B"
+    - "#4ECDC4"
+    - "#45B7D1"
+    - "#96CEB4"
+  
+  figure_size:
+    width: 12
+    height: 8
+  
+  dpi: 300
+
+# Paths
+paths:
+  data_dir: "data"
+  assets_dir: "assets"
+  models_dir: "models"
+  logs_dir: "logs"

@@ -1,0 +1,2001 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e0ff505cd01ea71ef9b67dce3288c4f0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_e0ff505cd01ea71ef9b67dce3288c4f0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e0ff505cd01ea71ef9b67dce3288c4f0 = L.map(
+                "map_e0ff505cd01ea71ef9b67dce3288c4f0",
+                {
+                    center: [40.7128, -74.006],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d43889329ba576060e3d96b47258ccfa = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d43889329ba576060e3d96b47258ccfa.addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var marker_a35c9957297fee77ac0d7a60b81cbf46 = L.marker(
+                [40.76247141530112, -74.01982643011712],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_20972f1650220a171fcf325ddee83f99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5666acc5e4940d69bbc0c6d0f68fce4d = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_453d41f067343918920acd2528cf6069 = $(`<div id="html_453d41f067343918920acd2528cf6069" style="width: 100.0%; height: 100.0%;">             <b>Region 0</b><br>             Air Quality: 126.1<br>             Water Contamination: 0.27<br>             Population Density: 2997<br>             Respiratory Risk: 0.02<br>             Waterborne Risk: 0.05<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_5666acc5e4940d69bbc0c6d0f68fce4d.setContent(html_453d41f067343918920acd2528cf6069);
+            
+        
+
+        marker_a35c9957297fee77ac0d7a60b81cbf46.bindPopup(popup_5666acc5e4940d69bbc0c6d0f68fce4d)
+        ;
+
+        
+    
+    
+                marker_a35c9957297fee77ac0d7a60b81cbf46.setIcon(icon_20972f1650220a171fcf325ddee83f99);
+            
+    
+            var marker_7ee4f49110e96c6ae6ca1f2d052b9143 = L.marker(
+                [40.777568853810074, -73.8536970143592],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_a7879f3d46521ecd11b1a4c05aa1e613 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b336e2d2572fd00b6e52de33c741b40a = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_8c8777166581a01959fb349f8b64f860 = $(`<div id="html_8c8777166581a01959fb349f8b64f860" style="width: 100.0%; height: 100.0%;">             <b>Region 1</b><br>             Air Quality: 117.4<br>             Water Contamination: 0.32<br>             Population Density: 2816<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.06<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_b336e2d2572fd00b6e52de33c741b40a.setContent(html_8c8777166581a01959fb349f8b64f860);
+            
+        
+
+        marker_7ee4f49110e96c6ae6ca1f2d052b9143.bindPopup(popup_b336e2d2572fd00b6e52de33c741b40a)
+        ;
+
+        
+    
+    
+                marker_7ee4f49110e96c6ae6ca1f2d052b9143.setIcon(icon_a7879f3d46521ecd11b1a4c05aa1e613);
+            
+    
+            var marker_0c1db524659875a29389c4b547e24518 = L.marker(
+                [40.689384662527665, -74.02941369569491],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_3465769f3188ea0ac480666f64769807 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec559fc18e46bb103edf0be94623afb9 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_fb963fc93ef6688776598ab8708c48be = $(`<div id="html_fb963fc93ef6688776598ab8708c48be" style="width: 100.0%; height: 100.0%;">             <b>Region 2</b><br>             Air Quality: 130.1<br>             Water Contamination: 0.30<br>             Population Density: 2910<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.02<br>             Chronic Risk: 0.02             </div>`)[0];
+                popup_ec559fc18e46bb103edf0be94623afb9.setContent(html_fb963fc93ef6688776598ab8708c48be);
+            
+        
+
+        marker_0c1db524659875a29389c4b547e24518.bindPopup(popup_ec559fc18e46bb103edf0be94623afb9)
+        ;
+
+        
+    
+    
+                marker_0c1db524659875a29389c4b547e24518.setIcon(icon_3465769f3188ea0ac480666f64769807);
+            
+    
+            var marker_763e29bea024a89e4f7d1302dd6af8d5 = L.marker(
+                [40.87072128155074, -73.9292565270847],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_55345f6939f05b0b4d81e54d79237002 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4174773553add8deac6424aae3249460 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_9d4a51bbe7365c82375c678e0345e036 = $(`<div id="html_9d4a51bbe7365c82375c678e0345e036" style="width: 100.0%; height: 100.0%;">             <b>Region 3</b><br>             Air Quality: 133.1<br>             Water Contamination: 0.26<br>             Population Density: 2886<br>             Respiratory Risk: 0.05<br>             Waterborne Risk: 0.00<br>             Chronic Risk: 0.07             </div>`)[0];
+                popup_4174773553add8deac6424aae3249460.setContent(html_9d4a51bbe7365c82375c678e0345e036);
+            
+        
+
+        marker_763e29bea024a89e4f7d1302dd6af8d5.bindPopup(popup_4174773553add8deac6424aae3249460)
+        ;
+
+        
+    
+    
+                marker_763e29bea024a89e4f7d1302dd6af8d5.setIcon(icon_55345f6939f05b0b4d81e54d79237002);
+            
+    
+            var marker_64d7b08a90a0a7c18825fec96e48b9ff = L.marker(
+                [40.6658525614065, -73.95174399564141],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_9e966a12ae3cd2db9b9c0901540fa671 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8960172d6e7d1784dad7652f6b666c1 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_c8158100ea73bc753fc38e423f9df000 = $(`<div id="html_c8158100ea73bc753fc38e423f9df000" style="width: 100.0%; height: 100.0%;">             <b>Region 4</b><br>             Air Quality: 130.0<br>             Water Contamination: 0.23<br>             Population Density: 2970<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.00<br>             Chronic Risk: 0.03             </div>`)[0];
+                popup_b8960172d6e7d1784dad7652f6b666c1.setContent(html_c8158100ea73bc753fc38e423f9df000);
+            
+        
+
+        marker_64d7b08a90a0a7c18825fec96e48b9ff.bindPopup(popup_b8960172d6e7d1784dad7652f6b666c1)
+        ;
+
+        
+    
+    
+                marker_64d7b08a90a0a7c18825fec96e48b9ff.setIcon(icon_9e966a12ae3cd2db9b9c0901540fa671);
+            
+    
+            var marker_2b9295bdc20009d1769fdb444af9f05e = L.marker(
+                [40.66645823071875, -74.05257297535702],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_d3d60123dfede6b68bffc621c3562bcd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb952c3e005815c5d46ebdc7c57a7e77 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_5056c7023c52d415135cb7ff50398e78 = $(`<div id="html_5056c7023c52d415135cb7ff50398e78" style="width: 100.0%; height: 100.0%;">             <b>Region 5</b><br>             Air Quality: 119.4<br>             Water Contamination: 0.27<br>             Population Density: 2741<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.06<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_fb952c3e005815c5d46ebdc7c57a7e77.setContent(html_5056c7023c52d415135cb7ff50398e78);
+            
+        
+
+        marker_2b9295bdc20009d1769fdb444af9f05e.bindPopup(popup_fb952c3e005815c5d46ebdc7c57a7e77)
+        ;
+
+        
+    
+    
+                marker_2b9295bdc20009d1769fdb444af9f05e.setIcon(icon_d3d60123dfede6b68bffc621c3562bcd);
+            
+    
+            var marker_290d0f18a0bb42bdc7196575454fbe3e = L.marker(
+                [40.7369962271566, -74.19732802446578],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_7c509da0f1de9193f8f693abe9188f18 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e629dead310fbdf5fb4dcc4246c80b44 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_eb0f338b4fd41f298c8f2ded32cd084f = $(`<div id="html_eb0f338b4fd41f298c8f2ded32cd084f" style="width: 100.0%; height: 100.0%;">             <b>Region 6</b><br>             Air Quality: 114.5<br>             Water Contamination: 0.21<br>             Population Density: 3056<br>             Respiratory Risk: 0.04<br>             Waterborne Risk: 0.00<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_e629dead310fbdf5fb4dcc4246c80b44.setContent(html_eb0f338b4fd41f298c8f2ded32cd084f);
+            
+        
+
+        marker_290d0f18a0bb42bdc7196575454fbe3e.bindPopup(popup_e629dead310fbdf5fb4dcc4246c80b44)
+        ;
+
+        
+    
+    
+                marker_290d0f18a0bb42bdc7196575454fbe3e.setIcon(icon_7c509da0f1de9193f8f693abe9188f18);
+            
+    
+            var marker_bba1d04d6c2001e5352a024f304fb59e = L.marker(
+                [40.5403082167487, -74.0622287529241],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_858db513c7d8002d5c978517a07f3c79 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0058008560be0821829a4eaf04a2d7d5 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_f142a3be94201813307c0b38e97bc6f0 = $(`<div id="html_f142a3be94201813307c0b38e97bc6f0" style="width: 100.0%; height: 100.0%;">             <b>Region 7</b><br>             Air Quality: 120.1<br>             Water Contamination: 0.37<br>             Population Density: 2488<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.04<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_0058008560be0821829a4eaf04a2d7d5.setContent(html_f142a3be94201813307c0b38e97bc6f0);
+            
+        
+
+        marker_bba1d04d6c2001e5352a024f304fb59e.bindPopup(popup_0058008560be0821829a4eaf04a2d7d5)
+        ;
+
+        
+    
+    
+                marker_bba1d04d6c2001e5352a024f304fb59e.setIcon(icon_858db513c7d8002d5c978517a07f3c79);
+            
+    
+            var marker_8a12bf1da64bccbf0c92311add0b33d2 = L.marker(
+                [40.61151688796656, -73.97457526674047],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_1d769c12a07e8620bbbf51499b9f25a3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cdf2aa6dff0b0f0a434ad30d8043fae6 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_84598465c662a8e5b982256366c72cc2 = $(`<div id="html_84598465c662a8e5b982256366c72cc2" style="width: 100.0%; height: 100.0%;">             <b>Region 8</b><br>             Air Quality: 128.3<br>             Water Contamination: 0.28<br>             Population Density: 3088<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.09<br>             Chronic Risk: 0.04             </div>`)[0];
+                popup_cdf2aa6dff0b0f0a434ad30d8043fae6.setContent(html_84598465c662a8e5b982256366c72cc2);
+            
+        
+
+        marker_8a12bf1da64bccbf0c92311add0b33d2.bindPopup(popup_cdf2aa6dff0b0f0a434ad30d8043fae6)
+        ;
+
+        
+    
+    
+                marker_8a12bf1da64bccbf0c92311add0b33d2.setIcon(icon_1d769c12a07e8620bbbf51499b9f25a3);
+            
+    
+            var marker_534e87f11b3f62a03760fee7114e13d1 = L.marker(
+                [40.62199759244788, -74.14723037013353],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_09347752bbe3374846d83e9825358a54 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33500c7c3c8e6959256efbc44d730edf = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_ab193a644fa980a045c5f3b8062dce84 = $(`<div id="html_ab193a644fa980a045c5f3b8062dce84" style="width: 100.0%; height: 100.0%;">             <b>Region 9</b><br>             Air Quality: 127.9<br>             Water Contamination: 0.30<br>             Population Density: 3017<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_33500c7c3c8e6959256efbc44d730edf.setContent(html_ab193a644fa980a045c5f3b8062dce84);
+            
+        
+
+        marker_534e87f11b3f62a03760fee7114e13d1.bindPopup(popup_33500c7c3c8e6959256efbc44d730edf)
+        ;
+
+        
+    
+    
+                marker_534e87f11b3f62a03760fee7114e13d1.setIcon(icon_09347752bbe3374846d83e9825358a54);
+            
+    
+            var marker_ae72d23ead5a1dbb1c0ead1e0dd1be23 = L.marker(
+                [40.85936487689216, -74.02857763004866],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_8183b4d6d4ac464754b08e76077aa77a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2c7324e30927d51c01e26784e3f47686 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_3d8041de183c3a38a0bf1da5346bbaaa = $(`<div id="html_3d8041de183c3a38a0bf1da5346bbaaa" style="width: 100.0%; height: 100.0%;">             <b>Region 10</b><br>             Air Quality: 121.7<br>             Water Contamination: 0.33<br>             Population Density: 3146<br>             Respiratory Risk: 0.03<br>             Waterborne Risk: 0.05<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_2c7324e30927d51c01e26784e3f47686.setContent(html_3d8041de183c3a38a0bf1da5346bbaaa);
+            
+        
+
+        marker_ae72d23ead5a1dbb1c0ead1e0dd1be23.bindPopup(popup_2c7324e30927d51c01e26784e3f47686)
+        ;
+
+        
+    
+    
+                marker_ae72d23ead5a1dbb1c0ead1e0dd1be23.setIcon(icon_8183b4d6d4ac464754b08e76077aa77a);
+            
+    
+            var marker_e16edb4c02f6e5a6693556ebbde61134 = L.marker(
+                [40.71955282046879, -74.14847481862135],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_8e3ea375b48584ebd436c074d455e32b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_495ff898a5307472e1323d8dc407df7e = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_25466afda4eca5b66d5393122a7c56ad = $(`<div id="html_25466afda4eca5b66d5393122a7c56ad" style="width: 100.0%; height: 100.0%;">             <b>Region 11</b><br>             Air Quality: 114.2<br>             Water Contamination: 0.28<br>             Population Density: 2961<br>             Respiratory Risk: 0.03<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.03             </div>`)[0];
+                popup_495ff898a5307472e1323d8dc407df7e.setContent(html_25466afda4eca5b66d5393122a7c56ad);
+            
+        
+
+        marker_e16edb4c02f6e5a6693556ebbde61134.bindPopup(popup_495ff898a5307472e1323d8dc407df7e)
+        ;
+
+        
+    
+    
+                marker_e16edb4c02f6e5a6693556ebbde61134.setIcon(icon_8e3ea375b48584ebd436c074d455e32b);
+            
+    
+            var marker_f4a7078b0e8c4b8f118eedc7c5abe071 = L.marker(
+                [40.65836172754749, -73.99490774102901],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_4b4cc2841c75aed8e83b070c53515960 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78d6058d2374f4f13e054eebb9c2df5d = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_cd7ce1e4e2f27fb8eb985cf001910fd1 = $(`<div id="html_cd7ce1e4e2f27fb8eb985cf001910fd1" style="width: 100.0%; height: 100.0%;">             <b>Region 12</b><br>             Air Quality: 116.3<br>             Water Contamination: 0.32<br>             Population Density: 3015<br>             Respiratory Risk: 0.02<br>             Waterborne Risk: 0.13<br>             Chronic Risk: 0.02             </div>`)[0];
+                popup_78d6058d2374f4f13e054eebb9c2df5d.setContent(html_cd7ce1e4e2f27fb8eb985cf001910fd1);
+            
+        
+
+        marker_f4a7078b0e8c4b8f118eedc7c5abe071.bindPopup(popup_78d6058d2374f4f13e054eebb9c2df5d)
+        ;
+
+        
+    
+    
+                marker_f4a7078b0e8c4b8f118eedc7c5abe071.setIcon(icon_4b4cc2841c75aed8e83b070c53515960);
+            
+    
+            var marker_524a1d5def8700a7893868f066ee3427 = L.marker(
+                [40.59770064225777, -73.96843019816544],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_2f003c3736f0fe70a3875443233ecd8d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6bbfa9de285dc5d888d31b74a87e6eef = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_532fd3ce0dec0cc587c86ac9fc390c0a = $(`<div id="html_532fd3ce0dec0cc587c86ac9fc390c0a" style="width: 100.0%; height: 100.0%;">             <b>Region 13</b><br>             Air Quality: 128.8<br>             Water Contamination: 0.24<br>             Population Density: 3137<br>             Respiratory Risk: 0.05<br>             Waterborne Risk: 0.09<br>             Chronic Risk: 0.02             </div>`)[0];
+                popup_6bbfa9de285dc5d888d31b74a87e6eef.setContent(html_532fd3ce0dec0cc587c86ac9fc390c0a);
+            
+        
+
+        marker_524a1d5def8700a7893868f066ee3427.bindPopup(popup_6bbfa9de285dc5d888d31b74a87e6eef)
+        ;
+
+        
+    
+    
+                marker_524a1d5def8700a7893868f066ee3427.setIcon(icon_2f003c3736f0fe70a3875443233ecd8d);
+            
+    
+            var marker_57fd304318b34454e4c6088756c123a4 = L.marker(
+                [40.65273613100812, -74.03516937497933],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_c851dfdc70ca66432c97e32e873aca78 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dcaee934ca909e141978f11082a3070d = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_49300b8a053a4756385dd526a9d801e8 = $(`<div id="html_49300b8a053a4756385dd526a9d801e8" style="width: 100.0%; height: 100.0%;">             <b>Region 14</b><br>             Air Quality: 109.1<br>             Water Contamination: 0.35<br>             Population Density: 2925<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.02<br>             Chronic Risk: 0.02             </div>`)[0];
+                popup_dcaee934ca909e141978f11082a3070d.setContent(html_49300b8a053a4756385dd526a9d801e8);
+            
+        
+
+        marker_57fd304318b34454e4c6088756c123a4.bindPopup(popup_dcaee934ca909e141978f11082a3070d)
+        ;
+
+        
+    
+    
+                marker_57fd304318b34454e4c6088756c123a4.setIcon(icon_c851dfdc70ca66432c97e32e873aca78);
+            
+    
+            var marker_fdea7a94932fe215d33ecb09e1f43801 = L.marker(
+                [40.65262933877706, -73.8207721815491],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_f2083fbc6d56d248db84fac2a76de863 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f661e0fcda6daf0de6d92131256263b1 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_a6ac43e81ec4949768014d3864d5aabd = $(`<div id="html_a6ac43e81ec4949768014d3864d5aabd" style="width: 100.0%; height: 100.0%;">             <b>Region 15</b><br>             Air Quality: 125.2<br>             Water Contamination: 0.28<br>             Population Density: 2849<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.09<br>             Chronic Risk: 0.07             </div>`)[0];
+                popup_f661e0fcda6daf0de6d92131256263b1.setContent(html_a6ac43e81ec4949768014d3864d5aabd);
+            
+        
+
+        marker_fdea7a94932fe215d33ecb09e1f43801.bindPopup(popup_f661e0fcda6daf0de6d92131256263b1)
+        ;
+
+        
+    
+    
+                marker_fdea7a94932fe215d33ecb09e1f43801.setIcon(icon_f2083fbc6d56d248db84fac2a76de863);
+            
+    
+            var marker_c860d444b3bb2c7cff16f63d3aefc471 = L.marker(
+                [40.71145027752621, -74.1117710928956],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_3448605391bcc1033e223df1aeaec7c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_14dc5b4f8f4be87975a3cd955ea57632 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_1b70e594b118f02760583124ec3e51da = $(`<div id="html_1b70e594b118f02760583124ec3e51da" style="width: 100.0%; height: 100.0%;">             <b>Region 16</b><br>             Air Quality: 125.1<br>             Water Contamination: 0.31<br>             Population Density: 3116<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.02<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_14dc5b4f8f4be87975a3cd955ea57632.setContent(html_1b70e594b118f02760583124ec3e51da);
+            
+        
+
+        marker_c860d444b3bb2c7cff16f63d3aefc471.bindPopup(popup_14dc5b4f8f4be87975a3cd955ea57632)
+        ;
+
+        
+    
+    
+                marker_c860d444b3bb2c7cff16f63d3aefc471.setIcon(icon_3448605391bcc1033e223df1aeaec7c9);
+            
+    
+            var marker_b573f3950f1440a8497eac4b44b9770c = L.marker(
+                [40.79505449121032, -74.12808436499711],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_fbd47ec7a26d9c584740c926c1a34101 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a592e33f4d5ab6f19cd26b7ce49cb8e5 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_6e66e175e2416c2d8b825ff0186cc364 = $(`<div id="html_6e66e175e2416c2d8b825ff0186cc364" style="width: 100.0%; height: 100.0%;">             <b>Region 17</b><br>             Air Quality: 126.3<br>             Water Contamination: 0.31<br>             Population Density: 2752<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.12<br>             Chronic Risk: 0.03             </div>`)[0];
+                popup_a592e33f4d5ab6f19cd26b7ce49cb8e5.setContent(html_6e66e175e2416c2d8b825ff0186cc364);
+            
+        
+
+        marker_b573f3950f1440a8497eac4b44b9770c.bindPopup(popup_a592e33f4d5ab6f19cd26b7ce49cb8e5)
+        ;
+
+        
+    
+    
+                marker_b573f3950f1440a8497eac4b44b9770c.setIcon(icon_fbd47ec7a26d9c584740c926c1a34101);
+            
+    
+            var marker_da03ddd1d713ad3f6010a6a1a5cd78a4 = L.marker(
+                [40.733686359500474, -74.20196701238798],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_a1a306fa9213b5ad09063c68e6e914c0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3f2f5aa5ef8181c1c5b29148e68249f = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_f3d24150ed9d970ecced5697f8542326 = $(`<div id="html_f3d24150ed9d970ecced5697f8542326" style="width: 100.0%; height: 100.0%;">             <b>Region 18</b><br>             Air Quality: 119.9<br>             Water Contamination: 0.27<br>             Population Density: 3144<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.07<br>             Chronic Risk: 0.07             </div>`)[0];
+                popup_b3f2f5aa5ef8181c1c5b29148e68249f.setContent(html_f3d24150ed9d970ecced5697f8542326);
+            
+        
+
+        marker_da03ddd1d713ad3f6010a6a1a5cd78a4.bindPopup(popup_b3f2f5aa5ef8181c1c5b29148e68249f)
+        ;
+
+        
+    
+    
+                marker_da03ddd1d713ad3f6010a6a1a5cd78a4.setIcon(icon_a1a306fa9213b5ad09063c68e6e914c0);
+            
+    
+            var marker_a4bbb78277374817559d5ac809f2ee33 = L.marker(
+                [40.57998139511016, -73.98631387641309],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_d950509eb9d9bb206be082b387eb9ecb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_395601fc7d0fe4dd0605fb926fc9f918 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_81e5f4cb339082384f86b9158bd71d40 = $(`<div id="html_81e5f4cb339082384f86b9158bd71d40" style="width: 100.0%; height: 100.0%;">             <b>Region 19</b><br>             Air Quality: 122.4<br>             Water Contamination: 0.36<br>             Population Density: 2948<br>             Respiratory Risk: 0.02<br>             Waterborne Risk: 0.04<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_395601fc7d0fe4dd0605fb926fc9f918.setContent(html_81e5f4cb339082384f86b9158bd71d40);
+            
+        
+
+        marker_a4bbb78277374817559d5ac809f2ee33.bindPopup(popup_395601fc7d0fe4dd0605fb926fc9f918)
+        ;
+
+        
+    
+    
+                marker_a4bbb78277374817559d5ac809f2ee33.setIcon(icon_d950509eb9d9bb206be082b387eb9ecb);
+            
+    
+            var marker_0c698aab377b00f958e201883ffd694c = L.marker(
+                [40.78664665799954, -73.98886317188101],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_733464959aeb9c54cf5516ac61aa7376 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1124ef17cd4a0e6c4a16de2539c94329 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_2ab765d352317120bc80259af8876255 = $(`<div id="html_2ab765d352317120bc80259af8876255" style="width: 100.0%; height: 100.0%;">             <b>Region 20</b><br>             Air Quality: 124.3<br>             Water Contamination: 0.30<br>             Population Density: 3008<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.06<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_1124ef17cd4a0e6c4a16de2539c94329.setContent(html_2ab765d352317120bc80259af8876255);
+            
+        
+
+        marker_0c698aab377b00f958e201883ffd694c.bindPopup(popup_1124ef17cd4a0e6c4a16de2539c94329)
+        ;
+
+        
+    
+    
+                marker_0c698aab377b00f958e201883ffd694c.setIcon(icon_733464959aeb9c54cf5516ac61aa7376);
+            
+    
+            var marker_0d2df75cb2e618f986889d785bb90cd8 = L.marker(
+                [40.701235171761176, -74.03611036955893],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_c00075cc80028337f38aa8f0b9352fad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7fee3b5a0ab032fc5ba8dd18469d03ae = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_2ba1757e57c64c49e33922af21814e77 = $(`<div id="html_2ba1757e57c64c49e33922af21814e77" style="width: 100.0%; height: 100.0%;">             <b>Region 21</b><br>             Air Quality: 127.0<br>             Water Contamination: 0.32<br>             Population Density: 2824<br>             Respiratory Risk: 0.02<br>             Waterborne Risk: 0.05<br>             Chronic Risk: 0.02             </div>`)[0];
+                popup_7fee3b5a0ab032fc5ba8dd18469d03ae.setContent(html_2ba1757e57c64c49e33922af21814e77);
+            
+        
+
+        marker_0d2df75cb2e618f986889d785bb90cd8.bindPopup(popup_7fee3b5a0ab032fc5ba8dd18469d03ae)
+        ;
+
+        
+    
+    
+                marker_0d2df75cb2e618f986889d785bb90cd8.setIcon(icon_c00075cc80028337f38aa8f0b9352fad);
+            
+    
+            var marker_99e24ceb90b9d4cd9641b2a8ab8f2050 = L.marker(
+                [40.56494780096326, -74.07798442083947],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_9697a7598024685143e984878da847e5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c580f675982bbeef242e94c041ef62f4 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_bcffa0f2ef6524ad22b9878c7c430711 = $(`<div id="html_bcffa0f2ef6524ad22b9878c7c430711" style="width: 100.0%; height: 100.0%;">             <b>Region 22</b><br>             Air Quality: 121.0<br>             Water Contamination: 0.30<br>             Population Density: 2855<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.02<br>             Chronic Risk: 0.06             </div>`)[0];
+                popup_c580f675982bbeef242e94c041ef62f4.setContent(html_bcffa0f2ef6524ad22b9878c7c430711);
+            
+        
+
+        marker_99e24ceb90b9d4cd9641b2a8ab8f2050.bindPopup(popup_c580f675982bbeef242e94c041ef62f4)
+        ;
+
+        
+    
+    
+                marker_99e24ceb90b9d4cd9641b2a8ab8f2050.setIcon(icon_9697a7598024685143e984878da847e5);
+            
+    
+            var marker_9a36430d2b674bb7b3274079a63594a0 = L.marker(
+                [40.66673612290402, -73.90028777737811],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_b310d5507061223faed70b66da4152cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe1abf2f216436a5b674b993f5e02f90 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_000819418e3b85038a7e324f5f5c8ee7 = $(`<div id="html_000819418e3b85038a7e324f5f5c8ee7" style="width: 100.0%; height: 100.0%;">             <b>Region 23</b><br>             Air Quality: 112.9<br>             Water Contamination: 0.34<br>             Population Density: 2678<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.08<br>             Chronic Risk: 0.04             </div>`)[0];
+                popup_fe1abf2f216436a5b674b993f5e02f90.setContent(html_000819418e3b85038a7e324f5f5c8ee7);
+            
+        
+
+        marker_9a36430d2b674bb7b3274079a63594a0.bindPopup(popup_fe1abf2f216436a5b674b993f5e02f90)
+        ;
+
+        
+    
+    
+                marker_9a36430d2b674bb7b3274079a63594a0.setIcon(icon_b310d5507061223faed70b66da4152cb);
+            
+    
+            var marker_04ea2b62243e0e27b23f77c9fbe85f9b = L.marker(
+                [40.74716182895685, -74.18230401553627],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_948644486b2edc06392d61ed3e132c9b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c67f438446c496cb9f3f8fd5f29623e7 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_aa0940a76af6025625a80965d35e00dd = $(`<div id="html_aa0940a76af6025625a80965d35e00dd" style="width: 100.0%; height: 100.0%;">             <b>Region 24</b><br>             Air Quality: 123.0<br>             Water Contamination: 0.28<br>             Population Density: 3199<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.08<br>             Chronic Risk: 0.03             </div>`)[0];
+                popup_c67f438446c496cb9f3f8fd5f29623e7.setContent(html_aa0940a76af6025625a80965d35e00dd);
+            
+        
+
+        marker_04ea2b62243e0e27b23f77c9fbe85f9b.bindPopup(popup_c67f438446c496cb9f3f8fd5f29623e7)
+        ;
+
+        
+    
+    
+                marker_04ea2b62243e0e27b23f77c9fbe85f9b.setIcon(icon_948644486b2edc06392d61ed3e132c9b);
+            
+    
+            var marker_df57476c91f60e151ed930890fbd8197 = L.marker(
+                [40.74520839693948, -74.04450822804164],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_44ff643a638d0e4e230083b4f404fe33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6718c00593e636ab49936a5bc4e7527b = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_c3869d71eb234ff978e17b9cb7c7dbc2 = $(`<div id="html_c3869d71eb234ff978e17b9cb7c7dbc2" style="width: 100.0%; height: 100.0%;">             <b>Region 25</b><br>             Air Quality: 117.8<br>             Water Contamination: 0.30<br>             Population Density: 3294<br>             Respiratory Risk: 0.05<br>             Waterborne Risk: 0.07<br>             Chronic Risk: 0.07             </div>`)[0];
+                popup_6718c00593e636ab49936a5bc4e7527b.setContent(html_c3869d71eb234ff978e17b9cb7c7dbc2);
+            
+        
+
+        marker_df57476c91f60e151ed930890fbd8197.bindPopup(popup_6718c00593e636ab49936a5bc4e7527b)
+        ;
+
+        
+    
+    
+                marker_df57476c91f60e151ed930890fbd8197.setIcon(icon_44ff643a638d0e4e230083b4f404fe33);
+            
+    
+            var marker_0630235c7daae6bc58765f2418faa007 = L.marker(
+                [40.6451077999694, -73.94483237111591],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_1199f6e38ff6643851b67b2de325abd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_50193aa2fbce7294791d6c8514fa1164 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_006a8055684ac9395f2d0758a5adcc3e = $(`<div id="html_006a8055684ac9395f2d0758a5adcc3e" style="width: 100.0%; height: 100.0%;">             <b>Region 26</b><br>             Air Quality: 132.8<br>             Water Contamination: 0.31<br>             Population Density: 3201<br>             Respiratory Risk: 0.03<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.03             </div>`)[0];
+                popup_50193aa2fbce7294791d6c8514fa1164.setContent(html_006a8055684ac9395f2d0758a5adcc3e);
+            
+        
+
+        marker_0630235c7daae6bc58765f2418faa007.bindPopup(popup_50193aa2fbce7294791d6c8514fa1164)
+        ;
+
+        
+    
+    
+                marker_0630235c7daae6bc58765f2418faa007.setIcon(icon_1199f6e38ff6643851b67b2de325abd3);
+            
+    
+            var marker_6a9a768031194191d0cc4a8968aa459f = L.marker(
+                [40.815899952249595, -73.91287198808838],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_6b627923ab7849b5f69c832106f502d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7373816f971292b01a4319f9d4a3d50 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_e9c8af6eafaae619260cf005714cb310 = $(`<div id="html_e9c8af6eafaae619260cf005714cb310" style="width: 100.0%; height: 100.0%;">             <b>Region 27</b><br>             Air Quality: 124.9<br>             Water Contamination: 0.30<br>             Population Density: 3024<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_e7373816f971292b01a4319f9d4a3d50.setContent(html_e9c8af6eafaae619260cf005714cb310);
+            
+        
+
+        marker_6a9a768031194191d0cc4a8968aa459f.bindPopup(popup_e7373816f971292b01a4319f9d4a3d50)
+        ;
+
+        
+    
+    
+                marker_6a9a768031194191d0cc4a8968aa459f.setIcon(icon_6b627923ab7849b5f69c832106f502d3);
+            
+    
+            var marker_072da08f12cb85971b8eabc576fa03cc = L.marker(
+                [40.62887824767774, -74.03692123758512],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_be05680045074a652ecc058435ffba43 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_75070d60ba942098e9cd6c2f4a96f7c3 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_d8587fe62921c837c19efe1944dd75d9 = $(`<div id="html_d8587fe62921c837c19efe1944dd75d9" style="width: 100.0%; height: 100.0%;">             <b>Region 28</b><br>             Air Quality: 121.2<br>             Water Contamination: 0.36<br>             Population Density: 3111<br>             Respiratory Risk: 0.02<br>             Waterborne Risk: 0.09<br>             Chronic Risk: 0.05             </div>`)[0];
+                popup_75070d60ba942098e9cd6c2f4a96f7c3.setContent(html_d8587fe62921c837c19efe1944dd75d9);
+            
+        
+
+        marker_072da08f12cb85971b8eabc576fa03cc.bindPopup(popup_75070d60ba942098e9cd6c2f4a96f7c3)
+        ;
+
+        
+    
+    
+                marker_072da08f12cb85971b8eabc576fa03cc.setIcon(icon_be05680045074a652ecc058435ffba43);
+            
+    
+            var marker_e1bfa1f6a66e908990628ec769000dac = L.marker(
+                [40.74592634314036, -73.90844548728776],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_b1b521949ffe12e17bd155a0a940fe7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aa7f0edeea8b12e7cd5c4190b2b9f7f7 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_55dc72eac1ec47bdff794905954caadf = $(`<div id="html_55dc72eac1ec47bdff794905954caadf" style="width: 100.0%; height: 100.0%;">             <b>Region 29</b><br>             Air Quality: 128.7<br>             Water Contamination: 0.26<br>             Population Density: 2707<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.05<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_aa7f0edeea8b12e7cd5c4190b2b9f7f7.setContent(html_55dc72eac1ec47bdff794905954caadf);
+            
+        
+
+        marker_e1bfa1f6a66e908990628ec769000dac.bindPopup(popup_aa7f0edeea8b12e7cd5c4190b2b9f7f7)
+        ;
+
+        
+    
+    
+                marker_e1bfa1f6a66e908990628ec769000dac.setIcon(icon_b1b521949ffe12e17bd155a0a940fe7e);
+            
+    
+            var marker_f9d43d4e6c45953946a6405e9dd6dc47 = L.marker(
+                [40.664882576215476, -74.02456589766638],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_d81f806019f4465d5bd9d1ef94df9bdb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_72a619470e3ab8aa380122908597f67b = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_55b4284c08496f1254e78bd7e5fe7fd8 = $(`<div id="html_55b4284c08496f1254e78bd7e5fe7fd8" style="width: 100.0%; height: 100.0%;">             <b>Region 30</b><br>             Air Quality: 130.0<br>             Water Contamination: 0.29<br>             Population Density: 2609<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.00<br>             Chronic Risk: 0.06             </div>`)[0];
+                popup_72a619470e3ab8aa380122908597f67b.setContent(html_55b4284c08496f1254e78bd7e5fe7fd8);
+            
+        
+
+        marker_f9d43d4e6c45953946a6405e9dd6dc47.bindPopup(popup_72a619470e3ab8aa380122908597f67b)
+        ;
+
+        
+    
+    
+                marker_f9d43d4e6c45953946a6405e9dd6dc47.setIcon(icon_d81f806019f4465d5bd9d1ef94df9bdb);
+            
+    
+            var marker_04fd74b3d1deeb21dbd30cabc82e8658 = L.marker(
+                [40.602166502599395, -74.12562066240807],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_a3607c2b638d8d0c1ff080d9c620ee7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f748340052c48d4c4a6bcf62810699b = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_09d99ec664d2d34c2f5596c499c313e4 = $(`<div id="html_09d99ec664d2d34c2f5596c499c313e4" style="width: 100.0%; height: 100.0%;">             <b>Region 31</b><br>             Air Quality: 115.0<br>             Water Contamination: 0.28<br>             Population Density: 2709<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.00<br>             Chronic Risk: 0.03             </div>`)[0];
+                popup_8f748340052c48d4c4a6bcf62810699b.setContent(html_09d99ec664d2d34c2f5596c499c313e4);
+            
+        
+
+        marker_04fd74b3d1deeb21dbd30cabc82e8658.bindPopup(popup_8f748340052c48d4c4a6bcf62810699b)
+        ;
+
+        
+    
+    
+                marker_04fd74b3d1deeb21dbd30cabc82e8658.setIcon(icon_a3607c2b638d8d0c1ff080d9c620ee7e);
+            
+    
+            var marker_68cc7a1cbdf9a3d8d8eed113e4ab20f1 = L.marker(
+                [40.79405258223942, -73.87037599714292],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_47b8cd5111256ccaf03901d7bbfea2c3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4e44049d3f733e99ca2c68b8b476f603 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_f1291a28b8fb3e3e4fa168ab7e542a14 = $(`<div id="html_f1291a28b8fb3e3e4fa168ab7e542a14" style="width: 100.0%; height: 100.0%;">             <b>Region 32</b><br>             Air Quality: 124.7<br>             Water Contamination: 0.33<br>             Population Density: 2668<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.07<br>             Chronic Risk: 0.07             </div>`)[0];
+                popup_4e44049d3f733e99ca2c68b8b476f603.setContent(html_f1291a28b8fb3e3e4fa168ab7e542a14);
+            
+        
+
+        marker_68cc7a1cbdf9a3d8d8eed113e4ab20f1.bindPopup(popup_4e44049d3f733e99ca2c68b8b476f603)
+        ;
+
+        
+    
+    
+                marker_68cc7a1cbdf9a3d8d8eed113e4ab20f1.setIcon(icon_47b8cd5111256ccaf03901d7bbfea2c3);
+            
+    
+            var marker_9935b490cd2e5c84370837dad55f1783 = L.marker(
+                [40.70559898784197, -73.9056467102108],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_60fb5f898f4c9cb0316fbe919a64aaa4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78fd972961a2d314a55d8886b47d9ce3 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_c19a30b61c6ec9d5ba85d27fe9f8135b = $(`<div id="html_c19a30b61c6ec9d5ba85d27fe9f8135b" style="width: 100.0%; height: 100.0%;">             <b>Region 33</b><br>             Air Quality: 112.2<br>             Water Contamination: 0.38<br>             Population Density: 2946<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.08<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_78fd972961a2d314a55d8886b47d9ce3.setContent(html_c19a30b61c6ec9d5ba85d27fe9f8135b);
+            
+        
+
+        marker_9935b490cd2e5c84370837dad55f1783.bindPopup(popup_78fd972961a2d314a55d8886b47d9ce3)
+        ;
+
+        
+    
+    
+                marker_9935b490cd2e5c84370837dad55f1783.setIcon(icon_60fb5f898f4c9cb0316fbe919a64aaa4);
+            
+    
+            var marker_08f64106dfc685c42b0e019d05f1fea4 = L.marker(
+                [40.748963602504766, -74.07051197546052],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_5d488e4e10286b178158749fdc8306fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4499b74ea910535bbdabfeb699708bd9 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_c3bd61af667bbc35b2a8a2585915a3ea = $(`<div id="html_c3bd61af667bbc35b2a8a2585915a3ea" style="width: 100.0%; height: 100.0%;">             <b>Region 34</b><br>             Air Quality: 119.5<br>             Water Contamination: 0.30<br>             Population Density: 3032<br>             Respiratory Risk: 0.02<br>             Waterborne Risk: 0.10<br>             Chronic Risk: 0.02             </div>`)[0];
+                popup_4499b74ea910535bbdabfeb699708bd9.setContent(html_c3bd61af667bbc35b2a8a2585915a3ea);
+            
+        
+
+        marker_08f64106dfc685c42b0e019d05f1fea4.bindPopup(popup_4499b74ea910535bbdabfeb699708bd9)
+        ;
+
+        
+    
+    
+                marker_08f64106dfc685c42b0e019d05f1fea4.setIcon(icon_5d488e4e10286b178158749fdc8306fb);
+            
+    
+            var marker_91d6fb368b87650a2b1cf6c9602effc4 = L.marker(
+                [40.748939560550845, -73.8521963433534],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_c5de5eff1443a8979909de3aedaa7e0d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71558e0937cd495e598d884c3e00ca62 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_fd421a8c4caf4dbe6884f409c046f878 = $(`<div id="html_fd421a8c4caf4dbe6884f409c046f878" style="width: 100.0%; height: 100.0%;">             <b>Region 35</b><br>             Air Quality: 126.5<br>             Water Contamination: 0.34<br>             Population Density: 2696<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.05<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_71558e0937cd495e598d884c3e00ca62.setContent(html_fd421a8c4caf4dbe6884f409c046f878);
+            
+        
+
+        marker_91d6fb368b87650a2b1cf6c9602effc4.bindPopup(popup_71558e0937cd495e598d884c3e00ca62)
+        ;
+
+        
+    
+    
+                marker_91d6fb368b87650a2b1cf6c9602effc4.setIcon(icon_c5de5eff1443a8979909de3aedaa7e0d);
+            
+    
+            var marker_7c89212ce80649c45983afeedd6b5c73 = L.marker(
+                [40.70921739608901, -73.8495356344186],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_8b2386b047b69d05fd4bfeeb1bc1b613 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9cf6adf5f3241ad450a9ae3b67d26b21 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_c9b50548e47c12fc70e7240a36f10fc9 = $(`<div id="html_c9b50548e47c12fc70e7240a36f10fc9" style="width: 100.0%; height: 100.0%;">             <b>Region 36</b><br>             Air Quality: 112.4<br>             Water Contamination: 0.31<br>             Population Density: 2944<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.10<br>             Chronic Risk: 0.04             </div>`)[0];
+                popup_9cf6adf5f3241ad450a9ae3b67d26b21.setContent(html_c9b50548e47c12fc70e7240a36f10fc9);
+            
+        
+
+        marker_7c89212ce80649c45983afeedd6b5c73.bindPopup(popup_9cf6adf5f3241ad450a9ae3b67d26b21)
+        ;
+
+        
+    
+    
+                marker_7c89212ce80649c45983afeedd6b5c73.setIcon(icon_8b2386b047b69d05fd4bfeeb1bc1b613);
+            
+    
+            var marker_122a929ad6e4bc72c411e83ba82864eb = L.marker(
+                [40.450825489591026, -73.92380974956248],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_b23b5ec6b6ccbd46c73c8ff3da5fb690 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ffa2e4e0f0cdaade60c2bb4674a3a78b = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_c540657f6153c296628a4fcaa7c5c872 = $(`<div id="html_c540657f6153c296628a4fcaa7c5c872" style="width: 100.0%; height: 100.0%;">             <b>Region 37</b><br>             Air Quality: 116.9<br>             Water Contamination: 0.30<br>             Population Density: 2941<br>             Respiratory Risk: 0.03<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_ffa2e4e0f0cdaade60c2bb4674a3a78b.setContent(html_c540657f6153c296628a4fcaa7c5c872);
+            
+        
+
+        marker_122a929ad6e4bc72c411e83ba82864eb.bindPopup(popup_ffa2e4e0f0cdaade60c2bb4674a3a78b)
+        ;
+
+        
+    
+    
+                marker_122a929ad6e4bc72c411e83ba82864eb.setIcon(icon_b23b5ec6b6ccbd46c73c8ff3da5fb690);
+            
+    
+            var marker_85acf16793e57ed671424d3cb9dd6925 = L.marker(
+                [40.72150470682382, -74.03590073504658],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_c266f8c9f7c6d8d76aee29aa3c37715e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fc8a3c3e2e03cebd50d1b137fb45d19a = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_3af495bd30145297b1a4bc3709d1cecf = $(`<div id="html_3af495bd30145297b1a4bc3709d1cecf" style="width: 100.0%; height: 100.0%;">             <b>Region 38</b><br>             Air Quality: 113.0<br>             Water Contamination: 0.27<br>             Population Density: 3347<br>             Respiratory Risk: 0.02<br>             Waterborne Risk: 0.04<br>             Chronic Risk: 0.06             </div>`)[0];
+                popup_fc8a3c3e2e03cebd50d1b137fb45d19a.setContent(html_3af495bd30145297b1a4bc3709d1cecf);
+            
+        
+
+        marker_85acf16793e57ed671424d3cb9dd6925.bindPopup(popup_fc8a3c3e2e03cebd50d1b137fb45d19a)
+        ;
+
+        
+    
+    
+                marker_85acf16793e57ed671424d3cb9dd6925.setIcon(icon_c266f8c9f7c6d8d76aee29aa3c37715e);
+            
+    
+            var marker_07590d1956501088295cce4e0eddb787 = L.marker(
+                [40.72197607765355, -74.2047568914601],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_8ed219b8e585fcb28afc3133bcf89441 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b45cb85913e961bbf74712aa55d102c7 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_6c511726dc5c75c0bcd7a5d954974d2e = $(`<div id="html_6c511726dc5c75c0bcd7a5d954974d2e" style="width: 100.0%; height: 100.0%;">             <b>Region 39</b><br>             Air Quality: 109.9<br>             Water Contamination: 0.33<br>             Population Density: 3129<br>             Respiratory Risk: 0.03<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_b45cb85913e961bbf74712aa55d102c7.setContent(html_6c511726dc5c75c0bcd7a5d954974d2e);
+            
+        
+
+        marker_07590d1956501088295cce4e0eddb787.bindPopup(popup_b45cb85913e961bbf74712aa55d102c7)
+        ;
+
+        
+    
+    
+                marker_07590d1956501088295cce4e0eddb787.setIcon(icon_8ed219b8e585fcb28afc3133bcf89441);
+            
+    
+            var marker_8e46e4272e6f675aa5075e27867d3346 = L.marker(
+                [40.690832811216254, -73.97028874284882],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_2accb70005f6db7e13a555a58b292721 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e37afa6a43318634371af42a6765a723 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_fc775dacea791b2ee52da277b4b2ffd2 = $(`<div id="html_fc775dacea791b2ee52da277b4b2ffd2" style="width: 100.0%; height: 100.0%;">             <b>Region 40</b><br>             Air Quality: 116.3<br>             Water Contamination: 0.30<br>             Population Density: 2867<br>             Respiratory Risk: 0.02<br>             Waterborne Risk: 0.04<br>             Chronic Risk: 0.06             </div>`)[0];
+                popup_e37afa6a43318634371af42a6765a723.setContent(html_fc775dacea791b2ee52da277b4b2ffd2);
+            
+        
+
+        marker_8e46e4272e6f675aa5075e27867d3346.bindPopup(popup_e37afa6a43318634371af42a6765a723)
+        ;
+
+        
+    
+    
+                marker_8e46e4272e6f675aa5075e27867d3346.setIcon(icon_2accb70005f6db7e13a555a58b292721);
+            
+    
+            var marker_8969b764a43cb0a948074aad672ea0bd = L.marker(
+                [40.860589404474155, -74.05782702182736],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_ce62448a2509a0e2b84b474ccbc1a828 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_75e7bc3bd658eb7c72b5c8c4d6cdb565 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_4f6fbaba29a120d1ee00139381bf40f0 = $(`<div id="html_4f6fbaba29a120d1ee00139381bf40f0" style="width: 100.0%; height: 100.0%;">             <b>Region 41</b><br>             Air Quality: 113.1<br>             Water Contamination: 0.25<br>             Population Density: 3052<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.07<br>             Chronic Risk: 0.02             </div>`)[0];
+                popup_75e7bc3bd658eb7c72b5c8c4d6cdb565.setContent(html_4f6fbaba29a120d1ee00139381bf40f0);
+            
+        
+
+        marker_8969b764a43cb0a948074aad672ea0bd.bindPopup(popup_75e7bc3bd658eb7c72b5c8c4d6cdb565)
+        ;
+
+        
+    
+    
+                marker_8969b764a43cb0a948074aad672ea0bd.setIcon(icon_ce62448a2509a0e2b84b474ccbc1a828);
+            
+    
+            var marker_6c14ef01e00b9fdd4344ab4764b310f9 = L.marker(
+                [40.63195063971068, -74.05617570435845],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_630857e104c39ae8e810da49dba69c7c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bde9d00bf3a055a9aa990685517bb487 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_0a6d7cb3d4564777fdc2bcec2c196852 = $(`<div id="html_0a6d7cb3d4564777fdc2bcec2c196852" style="width: 100.0%; height: 100.0%;">             <b>Region 42</b><br>             Air Quality: 124.6<br>             Water Contamination: 0.30<br>             Population Density: 3004<br>             Respiratory Risk: 0.03<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.03             </div>`)[0];
+                popup_bde9d00bf3a055a9aa990685517bb487.setContent(html_0a6d7cb3d4564777fdc2bcec2c196852);
+            
+        
+
+        marker_6c14ef01e00b9fdd4344ab4764b310f9.bindPopup(popup_bde9d00bf3a055a9aa990685517bb487)
+        ;
+
+        
+    
+    
+                marker_6c14ef01e00b9fdd4344ab4764b310f9.setIcon(icon_630857e104c39ae8e810da49dba69c7c);
+            
+    
+            var marker_9b7d4ad40065777790188e9de0058889 = L.marker(
+                [40.80434021177021, -73.97312488903403],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_e65f1045ecc734608917edafdd73cf80 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fabcd2e2fc28b059b4e6c762941a525b = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_166b535baa89f23707b60590ca62d1f6 = $(`<div id="html_166b535baa89f23707b60590ca62d1f6" style="width: 100.0%; height: 100.0%;">             <b>Region 43</b><br>             Air Quality: 129.9<br>             Water Contamination: 0.29<br>             Population Density: 2854<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.02<br>             Chronic Risk: 0.09             </div>`)[0];
+                popup_fabcd2e2fc28b059b4e6c762941a525b.setContent(html_166b535baa89f23707b60590ca62d1f6);
+            
+        
+
+        marker_9b7d4ad40065777790188e9de0058889.bindPopup(popup_fabcd2e2fc28b059b4e6c762941a525b)
+        ;
+
+        
+    
+    
+                marker_9b7d4ad40065777790188e9de0058889.setIcon(icon_e65f1045ecc734608917edafdd73cf80);
+            
+    
+            var marker_3e7b8921f05799b8fda23dd882f398b5 = L.marker(
+                [40.6598239796233, -73.95467325668866],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_bc043ea76965081ca627c7de897705cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_956a18dc392bab3b4f73166f914aa4bd = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_9cf032e14aae8f6157fcc04b47519a2b = $(`<div id="html_9cf032e14aae8f6157fcc04b47519a2b" style="width: 100.0%; height: 100.0%;">             <b>Region 44</b><br>             Air Quality: 131.4<br>             Water Contamination: 0.30<br>             Population Density: 2827<br>             Respiratory Risk: 0.03<br>             Waterborne Risk: 0.06<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_956a18dc392bab3b4f73166f914aa4bd.setContent(html_9cf032e14aae8f6157fcc04b47519a2b);
+            
+        
+
+        marker_3e7b8921f05799b8fda23dd882f398b5.bindPopup(popup_956a18dc392bab3b4f73166f914aa4bd)
+        ;
+
+        
+    
+    
+                marker_3e7b8921f05799b8fda23dd882f398b5.setIcon(icon_bc043ea76965081ca627c7de897705cc);
+            
+    
+            var marker_cafb510394dbb859ef9d6845157b7610 = L.marker(
+                [40.7225077549348, -73.90913550094672],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_3e4af2c167db831dbbdbb026cdcf7627 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7fddfabef967a1c4296142afb0a2091b = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_c6d8dd2444ed1b96627645805c7267a3 = $(`<div id="html_c6d8dd2444ed1b96627645805c7267a3" style="width: 100.0%; height: 100.0%;">             <b>Region 45</b><br>             Air Quality: 119.9<br>             Water Contamination: 0.29<br>             Population Density: 3083<br>             Respiratory Risk: 0.09<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_7fddfabef967a1c4296142afb0a2091b.setContent(html_c6d8dd2444ed1b96627645805c7267a3);
+            
+        
+
+        marker_cafb510394dbb859ef9d6845157b7610.bindPopup(popup_7fddfabef967a1c4296142afb0a2091b)
+        ;
+
+        
+    
+    
+                marker_cafb510394dbb859ef9d6845157b7610.setIcon(icon_3e4af2c167db831dbbdbb026cdcf7627);
+            
+    
+            var marker_ba45690ef4e8163e1963314d3fde42eb = L.marker(
+                [40.64259469061226, -74.03876621465977],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_12c9403b8b3c06e025d9f85697975e95 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f68e554889076804f1ac30bffacf7733 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_90f5e2583e19e9d7a7d2993d273872c4 = $(`<div id="html_90f5e2583e19e9d7a7d2993d273872c4" style="width: 100.0%; height: 100.0%;">             <b>Region 46</b><br>             Air Quality: 118.8<br>             Water Contamination: 0.30<br>             Population Density: 3059<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_f68e554889076804f1ac30bffacf7733.setContent(html_90f5e2583e19e9d7a7d2993d273872c4);
+            
+        
+
+        marker_ba45690ef4e8163e1963314d3fde42eb.bindPopup(popup_f68e554889076804f1ac30bffacf7733)
+        ;
+
+        
+    
+    
+                marker_ba45690ef4e8163e1963314d3fde42eb.setIcon(icon_12c9403b8b3c06e025d9f85697975e95);
+            
+    
+            var marker_7cd0a554320186b6569c582417a6c40e = L.marker(
+                [40.67358918468678, -74.15235149481322],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_ba9d418baac8fc9758e67240be7935de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_44ee9e859ec73915f14e0025a894fcc3 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_0286c7b865d2b8188dd7eeefeaf9397e = $(`<div id="html_0286c7b865d2b8188dd7eeefeaf9397e" style="width: 100.0%; height: 100.0%;">             <b>Region 47</b><br>             Air Quality: 110.3<br>             Water Contamination: 0.28<br>             Population Density: 2783<br>             Respiratory Risk: 0.00<br>             Waterborne Risk: 0.03<br>             Chronic Risk: 0.03             </div>`)[0];
+                popup_44ee9e859ec73915f14e0025a894fcc3.setContent(html_0286c7b865d2b8188dd7eeefeaf9397e);
+            
+        
+
+        marker_7cd0a554320186b6569c582417a6c40e.bindPopup(popup_44ee9e859ec73915f14e0025a894fcc3)
+        ;
+
+        
+    
+    
+                marker_7cd0a554320186b6569c582417a6c40e.setIcon(icon_ba9d418baac8fc9758e67240be7935de);
+            
+    
+            var marker_d45297a755e99b9a9d992e24afd43003 = L.marker(
+                [40.74241202770646, -73.97989447278201],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_0a951e2c56c2a97bd35c8b9b2fb76087 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_81ef3c5768696f3d85e4f3a240df57f6 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_fd561acdd0bfadcbaeb0d7877683d6e4 = $(`<div id="html_fd561acdd0bfadcbaeb0d7877683d6e4" style="width: 100.0%; height: 100.0%;">             <b>Region 48</b><br>             Air Quality: 125.1<br>             Water Contamination: 0.29<br>             Population Density: 2972<br>             Respiratory Risk: 0.04<br>             Waterborne Risk: 0.02<br>             Chronic Risk: 0.04             </div>`)[0];
+                popup_81ef3c5768696f3d85e4f3a240df57f6.setContent(html_fd561acdd0bfadcbaeb0d7877683d6e4);
+            
+        
+
+        marker_d45297a755e99b9a9d992e24afd43003.bindPopup(popup_81ef3c5768696f3d85e4f3a240df57f6)
+        ;
+
+        
+    
+    
+                marker_d45297a755e99b9a9d992e24afd43003.setIcon(icon_0a951e2c56c2a97bd35c8b9b2fb76087);
+            
+    
+            var marker_0206bd2939c8deb41d4d9b14bd8e9733 = L.marker(
+                [40.713311345664245, -74.02945871333752],
+                {
+}
+            ).addTo(map_e0ff505cd01ea71ef9b67dce3288c4f0);
+        
+    
+            var icon_db0160f13a2098bffdd59848ab775388 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8f53746ce3bf2202b94df5f3158cc34 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_81c7d0a291ad896ee61cd6f8dad71e48 = $(`<div id="html_81c7d0a291ad896ee61cd6f8dad71e48" style="width: 100.0%; height: 100.0%;">             <b>Region 49</b><br>             Air Quality: 134.7<br>             Water Contamination: 0.27<br>             Population Density: 3059<br>             Respiratory Risk: 0.03<br>             Waterborne Risk: 0.00<br>             Chronic Risk: 0.00             </div>`)[0];
+                popup_f8f53746ce3bf2202b94df5f3158cc34.setContent(html_81c7d0a291ad896ee61cd6f8dad71e48);
+            
+        
+
+        marker_0206bd2939c8deb41d4d9b14bd8e9733.bindPopup(popup_f8f53746ce3bf2202b94df5f3158cc34)
+        ;
+
+        
+    
+    
+                marker_0206bd2939c8deb41d4d9b14bd8e9733.setIcon(icon_db0160f13a2098bffdd59848ab775388);
+            
+</script>
+</html>
